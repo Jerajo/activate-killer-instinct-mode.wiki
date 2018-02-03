@@ -1,6 +1,4 @@
-Welcome to the activate-killer-instinct-mode wiki!
-
-# DOCUMENTATION
+**Welcome to the activate-killer-instinct-mode wiki!**
 
 ## Installation
 ## Usage
