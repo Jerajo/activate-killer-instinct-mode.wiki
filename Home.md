@@ -8,10 +8,10 @@
 
 ### Combo Mode 
 
-1. Display Lapse  
-1. Style  
-1. Combo Breaker on Delete  
-1. Exclamation Volume 
+1. [Display Lapse](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode#display-lapse) 
+1. [Style](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode#style)
+1. [Combo Breaker on Delete](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode#combo-breaker-on-delete)
+1. [Exclamation Volume](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode#exclamation-volume)
  
 ### Custom Exclamations  
 
