@@ -1,10 +1,10 @@
 **Welcome to the activate-killer-instinct-mode wiki!**
 
 ## [Installation](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Instalation)
-## Usage
+## [Usage](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Usage)
 * Enable/Disable the package  
 * Enable/Disable combo breaker on delete  
-## Settings
+## [Settings](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Settings)
 
 ### Combo Mode 
 
