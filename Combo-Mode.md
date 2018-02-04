@@ -1,7 +1,7 @@
 ### Display Lapse
 
-This setting indicates the lapse in streaks to display the exclamations.
-The lapse scale is Min 0, Max 100. You can change it by going to the package settings, or active-power-mode settings.
+This setting indicates the lapse in streaks to display the exclamations.  
+The lapse scale is Min 0, Max 100. You can change it by going to the package settings, or `active-power-mode` **settings**.
  
 Or by changing the value of exclamationEvery: Min:0 / Max:100 in your config.cson file.
 
