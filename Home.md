@@ -6,7 +6,7 @@
 * Enable/Disable combo breaker on delete  
 ## [Settings](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Settings)
 
-### Combo Mode 
+### [Combo Mode](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode)
 
 1. [Display Lapse](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode#display-lapse) 
 1. [Style](https://github.com/Jerajo/activate-killer-instinct-mode/wiki/Combo-Mode#style)
